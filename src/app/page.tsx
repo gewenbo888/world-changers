@@ -79,10 +79,10 @@ export default function Home() {
             <span className="note">Sovereign Stack · 主权栈</span>
           </div>
           <p className="sub" style={{ maxWidth: 740, marginBottom: 28, color: "var(--dim)" }}>
-            Great builders never rely on rented platforms that take a 10% cut or burn $1,663/mo across fragmented tools. After 29 days testing 80 live MCP &amp; x402 services, however, most solo creators still lack owned execution rails — so here are two direct paths.
+            Great builders never rely on rented platforms that take a 10% cut or burn $1,739/mo across fragmented tools. After 29 days testing 83 live MCP &amp; x402 services across 180 runs, however, most solo creators still lack owned execution rails — so here are two direct paths.
           </p>
           <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}>
-            <a className="card" href="https://psyverse.fun/pay?src=world-changers" target="_blank" rel="noopener noreferrer">
+            <a className="card" href="https://psyverse.fun/pay?src=world-changers&sku=master#checkout" target="_blank" rel="noopener noreferrer">
               <div className="top">
                 <span className="num">01</span>
                 <span className="tag">$29 / $49 · ¥99 / ¥199 · 1v1 $499</span>
@@ -96,22 +96,23 @@ export default function Home() {
               </p>
               <span className="tag">Unlock via psyverse.fun/pay →</span>
             </a>
-            <a className="card" href="https://sovereign-ai.psyverse.fun/?src=world-changers" target="_blank" rel="noopener noreferrer">
+            <a className="card" href="https://psyverse.fun/pay?src=world-changers&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer">
               <div className="top">
                 <span className="num">02</span>
-                <span className="tag">$59 Bundle vs $1,663</span>
+                <span className="tag">$59 Bundle vs $1,739 (Save $1,680)</span>
               </div>
               <h3>
                 Sovereign AI Hub
-                <span className="zh" style={{ display: "block", fontSize: "18px", color: "var(--dim)", marginTop: "6px" }}>79 在线工具 · 77 套自托管源码</span>
+                <span className="zh" style={{ display: "block", fontSize: "18px", color: "var(--dim)", marginTop: "6px" }}>83 在线工具 · 81 套自托管源码</span>
               </h3>
               <p style={{ color: "var(--dim)", fontSize: "15px" }}>
-                79 live Base USDC x402 APIs &amp; MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.
+                83 live Base USDC x402 APIs &amp; MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.
               </p>
-              <span className="tag">Open Sovereign AI Hub →</span>
+              <span className="tag">Unlock All 81 Kits ($59) →</span>
             </a>
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "22px", marginTop: "20px", fontFamily: "var(--font-mono)", fontSize: "12px", color: "var(--dim)" }}>
+            <a href="https://sovereign-ai.psyverse.fun/?src=world-changers" target="_blank" rel="noopener noreferrer">Sovereign AI Hub (83 APIs) ↗</a>
             <a href="https://ai-for-money.psyverse.fun/?src=world-changers" target="_blank" rel="noopener noreferrer" style={{ color: "var(--mint)" }}>AI for Money Playbooks ↗</a>
             <a href="https://psyverse.fun/payment?src=world-changers" target="_blank" rel="noopener noreferrer">WeChat · Alipay · Base USDC · PayPal ↗</a>
           </div>
@@ -121,8 +122,8 @@ export default function Home() {
       <footer>
         <div className="wrap row">
           <span>World Changers · 世界改变者图鉴</span>
-          <a href="https://psyverse.fun/pay?src=world-changers" target="_blank" rel="noopener noreferrer">Reality Sovereignty ($29/$49)</a>
-          <a href="https://sovereign-ai.psyverse.fun/?src=world-changers" target="_blank" rel="noopener noreferrer">77 AI Kits ($59)</a>
+          <a href="https://psyverse.fun/pay?src=world-changers&sku=master#checkout" target="_blank" rel="noopener noreferrer">Reality Sovereignty ($29/$49)</a>
+          <a href="https://psyverse.fun/pay?src=world-changers&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer">81 AI Kits ($59)</a>
           <a href="https://ai-for-money.psyverse.fun/?src=world-changers" target="_blank" rel="noopener noreferrer">AI for Money</a>
           <a href="https://psyverse.fun/payment?src=world-changers" target="_blank" rel="noopener noreferrer">Payment</a>
           <Link href="https://psyverse.fun">Psyverse Portfolio</Link>
